@@ -1,0 +1,446 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C04BAEE3A5BC95369C984AB /* LanternSeasonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2844F3E122609F40A0A4C59B /* LanternSeasonTests.swift */; };
+		6D2A08B6A1CFF133ED5FCF9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 604199D091B3BA2CFA25F70A /* Assets.xcassets */; };
+		8B57C9FAC93D86272DFF6426 /* LanternBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */; };
+		B5B07B9A063B7107AA317405 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = EE44F42A645DFA0503AD3F2B /* Localizable.strings */; };
+		CFCB55584EBE4922931B9804 /* TigerLanterns.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		430E31DD8981AA4DD1085580 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0783E98DB64BA9603F491661 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C282D6AA90077317C60227D2;
+			remoteInfo = TigerLanterns;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0CF3B1597CE5E43B177BD248 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1C92A8AF5DEA720728072867 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		226408E167A8E1C58F8C3EB0 /* TigerLanterns.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TigerLanterns.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		25C437887861B2F96CD9F85D /* ar-SA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ar-SA"; path = "ar-SA.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		2844F3E122609F40A0A4C59B /* LanternSeasonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanternSeasonTests.swift; sourceTree = "<group>"; };
+		405CF78202FC3183A03437CD /* en-US */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-US"; path = "en-US.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		604199D091B3BA2CFA25F70A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanternBoard.swift; sourceTree = "<group>"; };
+		6DCA133CF65FA00F07309E64 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TigerLanterns.swift; sourceTree = "<group>"; };
+		F68BB7BA29ACC95DA2E49ADF /* TigerLanternsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TigerLanternsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2D3DA186F1FD3C440623C5CA = {
+			isa = PBXGroup;
+			children = (
+				9AB16FDC8C08CC2BB14A1A06 /* Source */,
+				C74ECBD20824E1053B2C8CE3 /* UITests */,
+				E10BFC9C3A428DB3528B43A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9AB16FDC8C08CC2BB14A1A06 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				604199D091B3BA2CFA25F70A /* Assets.xcassets */,
+				65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */,
+				BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */,
+				EE44F42A645DFA0503AD3F2B /* Localizable.strings */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		C74ECBD20824E1053B2C8CE3 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				2844F3E122609F40A0A4C59B /* LanternSeasonTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		E10BFC9C3A428DB3528B43A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				226408E167A8E1C58F8C3EB0 /* TigerLanterns.app */,
+				F68BB7BA29ACC95DA2E49ADF /* TigerLanternsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96ED8E118E8CC39702FF9780 /* TigerLanternsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19A638B0F4E16F4B12FE90AF /* Build configuration list for PBXNativeTarget "TigerLanternsUITests" */;
+			buildPhases = (
+				9C2E46965DDA5BF8C0BD299A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				262751CE9826A416CEFAD880 /* PBXTargetDependency */,
+			);
+			name = TigerLanternsUITests;
+			packageProductDependencies = (
+			);
+			productName = TigerLanternsUITests;
+			productReference = F68BB7BA29ACC95DA2E49ADF /* TigerLanternsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C282D6AA90077317C60227D2 /* TigerLanterns */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCDE0244060679F5BABE9AB8 /* Build configuration list for PBXNativeTarget "TigerLanterns" */;
+			buildPhases = (
+				1FCF91B43B4141EACFF525FD /* Sources */,
+				63AFF94EC34258526C313F66 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TigerLanterns;
+			packageProductDependencies = (
+			);
+			productName = TigerLanterns;
+			productReference = 226408E167A8E1C58F8C3EB0 /* TigerLanterns.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0783E98DB64BA9603F491661 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					96ED8E118E8CC39702FF9780 = {
+						TestTargetID = C282D6AA90077317C60227D2;
+					};
+				};
+			};
+			buildConfigurationList = 6FE2998CFE5BABAB633C99A2 /* Build configuration list for PBXProject "TigerLanterns" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"ar-SA",
+				en,
+				"en-GB",
+				"en-US",
+				"zh-Hant",
+			);
+			mainGroup = 2D3DA186F1FD3C440623C5CA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E10BFC9C3A428DB3528B43A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C282D6AA90077317C60227D2 /* TigerLanterns */,
+				96ED8E118E8CC39702FF9780 /* TigerLanternsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		63AFF94EC34258526C313F66 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D2A08B6A1CFF133ED5FCF9A /* Assets.xcassets in Resources */,
+				B5B07B9A063B7107AA317405 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1FCF91B43B4141EACFF525FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B57C9FAC93D86272DFF6426 /* LanternBoard.swift in Sources */,
+				CFCB55584EBE4922931B9804 /* TigerLanterns.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C2E46965DDA5BF8C0BD299A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C04BAEE3A5BC95369C984AB /* LanternSeasonTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		262751CE9826A416CEFAD880 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C282D6AA90077317C60227D2 /* TigerLanterns */;
+			targetProxy = 430E31DD8981AA4DD1085580 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		EE44F42A645DFA0503AD3F2B /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				25C437887861B2F96CD9F85D /* ar-SA */,
+				0CF3B1597CE5E43B177BD248 /* en */,
+				1C92A8AF5DEA720728072867 /* en-GB */,
+				405CF78202FC3183A03437CD /* en-US */,
+				6DCA133CF65FA00F07309E64 /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		41972B4A35D1DE6223E96B2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.tigerlanterns.lights.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TigerLanterns;
+			};
+			name = Release;
+		};
+		4594E2C77CDA4301F99CAF71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		56E061C1094A4E670BCBFE54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tiger Lanterns";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.tigerlanterns.lights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6A4328839D7448B38391F0B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		879436193E272A99CE511747 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tiger Lanterns";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.tigerlanterns.lights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9B1D7EFA71D4E289DDF56DD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.tigerlanterns.lights.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TigerLanterns;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19A638B0F4E16F4B12FE90AF /* Build configuration list for PBXNativeTarget "TigerLanternsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B1D7EFA71D4E289DDF56DD9 /* Debug */,
+				41972B4A35D1DE6223E96B2F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6FE2998CFE5BABAB633C99A2 /* Build configuration list for PBXProject "TigerLanterns" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4594E2C77CDA4301F99CAF71 /* Debug */,
+				6A4328839D7448B38391F0B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FCDE0244060679F5BABE9AB8 /* Build configuration list for PBXNativeTarget "TigerLanterns" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56E061C1094A4E670BCBFE54 /* Debug */,
+				879436193E272A99CE511747 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0783E98DB64BA9603F491661 /* Project object */;
+}
