@@ -1,4 +1,4 @@
-<!-- gf-brief source=ab96be441af8b85befff0e9c8540406f87e6368ae2b773e2cb1f412b98a154aa written=2026-11-30T20:45:06+03:00 -->
+<!-- gf-brief source=6d6d0e7b23b2f0d0bc668b90e57995bdf400b6c8fa34526927e7dc4cf7480e68 written=2026-11-30T20:48:47+03:00 -->
 # Tiger Lanterns
 
 ## What it is
