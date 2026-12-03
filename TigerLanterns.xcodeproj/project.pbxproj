@@ -8,10 +8,25 @@
 
 /* Begin PBXBuildFile section */
 		0C04BAEE3A5BC95369C984AB /* LanternSeasonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2844F3E122609F40A0A4C59B /* LanternSeasonTests.swift */; };
+		2553CB6EDCB7F8C47634EEF6 /* DataCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4024AA2EAE841AACAA844FCA /* DataCache.swift */; };
+		50B0673A2100D04A3010CE31 /* DisplayMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C9A3F21526F11FBBAB99E1 /* DisplayMode.swift */; };
+		56A435BEB617882F25EF395A /* AttributionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD1A6A8D44E8D0DEAC86060 /* AttributionService.swift */; };
 		6D2A08B6A1CFF133ED5FCF9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 604199D091B3BA2CFA25F70A /* Assets.xcassets */; };
+		7A01C0D3D6C18D88D603B6FC /* SessionVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BFC6DFBA39858DF5A374BF2 /* SessionVault.swift */; };
+		7AB485A94D2D9EEC8380EF58 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33ABEC7CFC0B8BAE9D157186 /* AppConfiguration.swift */; };
 		8B57C9FAC93D86272DFF6426 /* LanternBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */; };
+		A5F8CF953B14861E963FE86C /* WebContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A80D1F9890EF0707A0080EA /* WebContentView.swift */; };
 		B5B07B9A063B7107AA317405 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = EE44F42A645DFA0503AD3F2B /* Localizable.strings */; };
+		B6438D842DF5EED0DD6D6B03 /* BlackResources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 8BD5A7DF5E8DE5021D2055EE /* BlackResources.bundle */; };
+		CAFDF5D52FA61CF46AA58601 /* BlackExternalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F7FA641E6CED649F462396 /* BlackExternalLinks.swift */; };
 		CFCB55584EBE4922931B9804 /* TigerLanterns.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */; };
+		D2A5A0215821D0BE96ACC987 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 758C25C7E3F9B20BE76DAE7F /* NetworkService.swift */; };
+		D58ACA8FA546DD66030B3ADB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0A6448C6BC11EF5482D22547 /* PrivacyInfo.xcprivacy */; };
+		D9635221EF34E7CE4084CC96 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669B6B9E17DEB0F0E89C59C6 /* AppRouter.swift */; };
+		DC69A46046562E9DB92B86A7 /* WebLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B07363C990BE9FFEEAFBC2 /* WebLaunchView.swift */; };
+		F009CC02FCE27E939CE16953 /* AttributionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4BC3E20A38D0EC233FE2AE7 /* AttributionDelegate.swift */; };
+		F138B0E7AB78BDDC1A5C2A6F /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = D4C991E260085589FFEF9A89 /* AppsFlyerLib-Static */; };
+		F66347D0D4D491C6081E5E9F /* LaunchAttribution.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B79E005B76E39FE3B0F0CB1 /* LaunchAttribution.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -25,23 +40,49 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		08C9A3F21526F11FBBAB99E1 /* DisplayMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayMode.swift; sourceTree = "<group>"; };
+		0A6448C6BC11EF5482D22547 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0A80D1F9890EF0707A0080EA /* WebContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebContentView.swift; sourceTree = "<group>"; };
 		0CF3B1597CE5E43B177BD248 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1C92A8AF5DEA720728072867 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		226408E167A8E1C58F8C3EB0 /* TigerLanterns.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TigerLanterns.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		25C437887861B2F96CD9F85D /* ar-SA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ar-SA"; path = "ar-SA.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		2844F3E122609F40A0A4C59B /* LanternSeasonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanternSeasonTests.swift; sourceTree = "<group>"; };
+		2BFC6DFBA39858DF5A374BF2 /* SessionVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionVault.swift; sourceTree = "<group>"; };
+		33ABEC7CFC0B8BAE9D157186 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		4024AA2EAE841AACAA844FCA /* DataCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataCache.swift; sourceTree = "<group>"; };
 		405CF78202FC3183A03437CD /* en-US */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-US"; path = "en-US.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		4B79E005B76E39FE3B0F0CB1 /* LaunchAttribution.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAttribution.swift; sourceTree = "<group>"; };
 		604199D091B3BA2CFA25F70A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanternBoard.swift; sourceTree = "<group>"; };
+		669B6B9E17DEB0F0E89C59C6 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
 		6DCA133CF65FA00F07309E64 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		758C25C7E3F9B20BE76DAE7F /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		8BD1A6A8D44E8D0DEAC86060 /* AttributionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributionService.swift; sourceTree = "<group>"; };
+		8BD5A7DF5E8DE5021D2055EE /* BlackResources.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = BlackResources.bundle; sourceTree = "<group>"; };
+		A7B07363C990BE9FFEEAFBC2 /* WebLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebLaunchView.swift; sourceTree = "<group>"; };
 		BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TigerLanterns.swift; sourceTree = "<group>"; };
+		D4BC3E20A38D0EC233FE2AE7 /* AttributionDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributionDelegate.swift; sourceTree = "<group>"; };
+		F3F7FA641E6CED649F462396 /* BlackExternalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackExternalLinks.swift; sourceTree = "<group>"; };
 		F68BB7BA29ACC95DA2E49ADF /* TigerLanternsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TigerLanternsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E3438824745E8E2F04879B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F138B0E7AB78BDDC1A5C2A6F /* AppsFlyerLib-Static in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		2D3DA186F1FD3C440623C5CA = {
 			isa = PBXGroup;
 			children = (
+				EC4F903842C7B4557E0375CB /* Black */,
 				9AB16FDC8C08CC2BB14A1A06 /* Source */,
 				C74ECBD20824E1053B2C8CE3 /* UITests */,
 				E10BFC9C3A428DB3528B43A9 /* Products */,
@@ -52,8 +93,13 @@
 			isa = PBXGroup;
 			children = (
 				604199D091B3BA2CFA25F70A /* Assets.xcassets */,
+				D4BC3E20A38D0EC233FE2AE7 /* AttributionDelegate.swift */,
+				8BD1A6A8D44E8D0DEAC86060 /* AttributionService.swift */,
 				65B279FE6BD5A5B8AEA5340D /* LanternBoard.swift */,
+				4B79E005B76E39FE3B0F0CB1 /* LaunchAttribution.swift */,
+				0A6448C6BC11EF5482D22547 /* PrivacyInfo.xcprivacy */,
 				BBEC65EC34C6F94ED5263BEA /* TigerLanterns.swift */,
+				A7B07363C990BE9FFEEAFBC2 /* WebLaunchView.swift */,
 				EE44F42A645DFA0503AD3F2B /* Localizable.strings */,
 			);
 			path = Source;
@@ -74,6 +120,22 @@
 				F68BB7BA29ACC95DA2E49ADF /* TigerLanternsUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		EC4F903842C7B4557E0375CB /* Black */ = {
+			isa = PBXGroup;
+			children = (
+				33ABEC7CFC0B8BAE9D157186 /* AppConfiguration.swift */,
+				669B6B9E17DEB0F0E89C59C6 /* AppRouter.swift */,
+				F3F7FA641E6CED649F462396 /* BlackExternalLinks.swift */,
+				8BD5A7DF5E8DE5021D2055EE /* BlackResources.bundle */,
+				4024AA2EAE841AACAA844FCA /* DataCache.swift */,
+				08C9A3F21526F11FBBAB99E1 /* DisplayMode.swift */,
+				758C25C7E3F9B20BE76DAE7F /* NetworkService.swift */,
+				2BFC6DFBA39858DF5A374BF2 /* SessionVault.swift */,
+				0A80D1F9890EF0707A0080EA /* WebContentView.swift */,
+			);
+			path = Black;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -103,6 +165,7 @@
 			buildPhases = (
 				1FCF91B43B4141EACFF525FD /* Sources */,
 				63AFF94EC34258526C313F66 /* Resources */,
+				E3438824745E8E2F04879B84 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -110,6 +173,7 @@
 			);
 			name = TigerLanterns;
 			packageProductDependencies = (
+				D4C991E260085589FFEF9A89 /* AppsFlyerLib-Static */,
 			);
 			productName = TigerLanterns;
 			productReference = 226408E167A8E1C58F8C3EB0 /* TigerLanterns.app */;
@@ -142,6 +206,9 @@
 			);
 			mainGroup = 2D3DA186F1FD3C440623C5CA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AEF1802532DBEA2787983F82 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E10BFC9C3A428DB3528B43A9 /* Products */;
 			projectDirPath = "";
@@ -159,7 +226,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				6D2A08B6A1CFF133ED5FCF9A /* Assets.xcassets in Resources */,
+				B6438D842DF5EED0DD6D6B03 /* BlackResources.bundle in Resources */,
 				B5B07B9A063B7107AA317405 /* Localizable.strings in Resources */,
+				D58ACA8FA546DD66030B3ADB /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,8 +239,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7AB485A94D2D9EEC8380EF58 /* AppConfiguration.swift in Sources */,
+				D9635221EF34E7CE4084CC96 /* AppRouter.swift in Sources */,
+				F009CC02FCE27E939CE16953 /* AttributionDelegate.swift in Sources */,
+				56A435BEB617882F25EF395A /* AttributionService.swift in Sources */,
+				CAFDF5D52FA61CF46AA58601 /* BlackExternalLinks.swift in Sources */,
+				2553CB6EDCB7F8C47634EEF6 /* DataCache.swift in Sources */,
+				50B0673A2100D04A3010CE31 /* DisplayMode.swift in Sources */,
 				8B57C9FAC93D86272DFF6426 /* LanternBoard.swift in Sources */,
+				F66347D0D4D491C6081E5E9F /* LaunchAttribution.swift in Sources */,
+				D2A5A0215821D0BE96ACC987 /* NetworkService.swift in Sources */,
+				7A01C0D3D6C18D88D603B6FC /* SessionVault.swift in Sources */,
 				CFCB55584EBE4922931B9804 /* TigerLanterns.swift in Sources */,
+				A5F8CF953B14861E963FE86C /* WebContentView.swift in Sources */,
+				DC69A46046562E9DB92B86A7 /* WebLaunchView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -295,11 +376,15 @@
 		56E061C1094A4E670BCBFE54 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = AppInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Tiger Lanterns";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Use the camera to take a photo or video to attach to a form.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Use the microphone to record sound in a video you attach to a form.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose photos or videos from your library to attach to a form.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -376,11 +461,15 @@
 		879436193E272A99CE511747 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = AppInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Tiger Lanterns";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Use the camera to take a photo or video to attach to a form.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Use the microphone to record sound in a video you attach to a form.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose photos or videos from your library to attach to a form.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -441,6 +530,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AEF1802532DBEA2787983F82 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = exactVersion;
+				version = 6.18.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D4C991E260085589FFEF9A89 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AEF1802532DBEA2787983F82 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0783E98DB64BA9603F491661 /* Project object */;
 }

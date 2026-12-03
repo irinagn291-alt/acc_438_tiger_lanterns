@@ -96,7 +96,8 @@ struct Lantern: View {
 }
 
 @main struct TigerLanternsApp: App {
-    var body: some Scene { WindowGroup { Festival() } }
+    @UIApplicationDelegateAdaptor(AttributionDelegate.self) private var attributionDelegate
+    var body: some Scene { WindowGroup { WebLaunchView { _ in Festival() } } }
 }
 
 struct Festival: View {
