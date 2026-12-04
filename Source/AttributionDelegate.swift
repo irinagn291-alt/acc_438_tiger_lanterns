@@ -1,10 +1,56 @@
+import SwiftUI
 import UIKit
 import AppsFlyerLib
 import AppTrackingTransparency
 import AdSupport
 
 @MainActor
+final class ConsentPreferences: ObservableObject {
+    static let shared = ConsentPreferences()
+    private static let key = "advertisingConsent.v1"
+    @Published private(set) var choice: AdvertisingConsent?
+
+    private init() {
+        if let data = UserDefaults.standard.data(forKey: Self.key) {
+            choice = try? JSONDecoder().decode(AdvertisingConsent.self, from: data)
+        }
+    }
+
+    // Use the restrictive settings until the user supplies a choice.
+    var effectiveChoice: AdvertisingConsent {
+        choice ?? AdvertisingConsent(gdprApplies: true, dataUsage: false, personalization: false)
+    }
+
+    func save(_ value: AdvertisingConsent) {
+        UserDefaults.standard.set(try? JSONEncoder().encode(value), forKey: Self.key)
+        choice = value
+        guard AttributionDelegate.devKey != nil else { return }
+        apply(value)
+        LaunchAttribution.shared.refreshDevice()
+    }
+
+    func apply(_ value: AdvertisingConsent) {
+        AppsFlyerLib.shared().setConsentData(AppsFlyerConsent(
+            isUserSubjectToGDPR: NSNumber(value: value.gdprApplies),
+            hasConsentForDataUsage: value.gdprApplies ? NSNumber(value: value.dataUsage) : nil,
+            hasConsentForAdsPersonalization: value.gdprApplies ? NSNumber(value: value.personalization) : nil,
+            hasConsentForAdStorage: nil
+        ))
+    }
+}
+
+@MainActor
 final class AttributionDelegate: NSObject, UIApplicationDelegate {
+    static var isScreenshotRun: Bool {
+        #if DEBUG && targetEnvironment(simulator)
+        let process = ProcessInfo.processInfo
+        return process.arguments.contains("-ReviewScreen") || process.arguments.contains("-AppStoreScreenshots")
+            || process.environment["APPSTORE_SCREENSHOTS"] == "1"
+        #else
+        return false
+        #endif
+    }
+
     static var devKey: String? {
         guard let value = Bundle.main.object(forInfoDictionaryKey: "AppsFlyerDevKey") as? String else { return nil }
         let key = value.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -13,7 +59,7 @@ final class AttributionDelegate: NSObject, UIApplicationDelegate {
 
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
-        guard let key = Self.devKey else { return true }
+        guard !Self.isScreenshotRun, let key = Self.devKey else { return true }
         AppsFlyerLib.shared().appsFlyerDevKey = key
         AppsFlyerLib.shared().appleAppID = "6841088484"
         AppsFlyerLib.shared().waitForATTUserAuthorization(timeoutInterval: 60)
@@ -25,6 +71,7 @@ final class AttributionDelegate: NSObject, UIApplicationDelegate {
     }
 
     @objc private func applicationDidBecomeActive() {
+        ConsentPreferences.shared.apply(ConsentPreferences.shared.effectiveChoice)
         AppsFlyerLib.shared().start()
         Task { @MainActor in
             LaunchAttribution.shared.refreshDevice()
@@ -49,7 +96,7 @@ final class AttributionDelegate: NSObject, UIApplicationDelegate {
                 return
             }
             guard status == .notDetermined else {
-                LaunchAttribution.shared.refreshDevice()
+                LaunchAttribution.shared.trackingDidResolve()
                 return
             }
             guard UIApplication.shared.applicationState == .active else {
@@ -72,7 +119,7 @@ final class AttributionDelegate: NSObject, UIApplicationDelegate {
         private static func finish(_ status: ATTrackingManager.AuthorizationStatus) {
             asking = false
             if status != .notDetermined {
-                LaunchAttribution.shared.refreshDevice(force: true)
+                LaunchAttribution.shared.trackingDidResolve(forceUpdate: true)
                 if status == .authorized {
                     Task { @MainActor in
                         // IDFA can become readable shortly after ATT reports authorization.

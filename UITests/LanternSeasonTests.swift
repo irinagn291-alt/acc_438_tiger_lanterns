@@ -7,7 +7,7 @@ final class LanternSeasonTests: XCTestCase {
     }
     func testCampaignDailyAndHonours() {
         continueAfterFailure=false
-        app.launchArguments=["-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
+        app.launchArguments=["-ReviewScreen","-AppleLanguages","(en-GB)","-AppleLocale","en_GB"]
         app.launch()
         shot("TigerLanterns-Menu")
         app.buttons["continue"].tap()

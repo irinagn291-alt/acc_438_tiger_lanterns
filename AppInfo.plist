@@ -482,6 +482,10 @@
 		</dict>
 		<dict>
 			<key>SKAdNetworkIdentifier</key>
+			<string>v4nxqhlyqp.skadnetwork</string>
+		</dict>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
 			<string>v72qych5uu.skadnetwork</string>
 		</dict>
 		<dict>
@@ -546,6 +550,8 @@
 		</dict>
 	</array>
 	<key>AppsFlyerDevKey</key>
-	<string>$(APPSFLYER_DEV_KEY)</string>
+	<string>xKzVjZPx5DQda2jXY3oWTX</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 </dict>
 </plist>

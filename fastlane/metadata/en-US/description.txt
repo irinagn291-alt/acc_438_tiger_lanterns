@@ -1,1 +1,7 @@
-Figure out how the switches control the lanterns and light the target pattern. Explore 96 courtyard puzzles, use six switch rules, and take on daily challenges.
+One tap lights the center lantern and changes its neighbors. A second tap can undo part of your plan or put the last light exactly where it belongs. Tiger Lanterns is a logic puzzle played on a three-by-three board, with a different switching rule in each district of a lantern festival.
+
+The festival map contains 96 courtyards divided into six districts. Begin at Paper Gate, where a switch changes a cross of lights. At Lotus Pond the connections run diagonally. Later districts stretch the effect along rows and columns, or give an edge switch a different reach from one in the center. The rule appears above the board, so you can trace which lamps will change before you touch one.
+
+Some courtyards ask you to light every lantern. Others mark the target lamps with stars, and the unmarked lanterns must finish dark. A move counter lets you compare your route with par, the fewest taps needed for that starting position. In the campaign, a hint points to a useful switch. Restart to try the same arrangement from the beginning and see if you can reach the pattern in fewer moves.
+
+Return to the map to revisit a favorite courtyard or explore another district. The Daily challenge offers a board separate from your campaign progress. Match its pattern at par without a hint to earn a daily seal. Festival honours records milestones ranging from your first illuminated courtyard to completing every district and earning seven daily seals.

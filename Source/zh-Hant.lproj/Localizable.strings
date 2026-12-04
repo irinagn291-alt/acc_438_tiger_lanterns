@@ -41,3 +41,14 @@
 "Try again at par for the daily seal." = "再試一次，以最少步數取得每日印章。";
 "Daily challenge" = "每日挑戰";
 "Courtyards lit %lld / 96" = "已點亮 %lld / 96 座庭院";
+
+"Advertising privacy" = "廣告隱私";
+"Your location" = "你目前的位置";
+"Choose a region" = "選擇地區";
+"EEA, UK or Switzerland" = "歐洲經濟區、英國或瑞士";
+"Elsewhere" = "其他地區";
+"Select where you are currently located. You can change these choices at any time." = "請選擇你目前所在的地區。你可以隨時更改這些選項。";
+"Share data for advertising" = "分享資料以供廣告用途";
+"Allow personalized ads" = "允許個人化廣告";
+"Your choices are shared with AppsFlyer and our servers. Leave both options off to decline." = "你的選擇會傳送給 AppsFlyer 和我們的伺服器。如欲拒絕，請將兩個選項保持關閉。";
+"Save choices" = "儲存選擇";

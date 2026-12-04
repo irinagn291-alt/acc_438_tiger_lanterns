@@ -1,6 +1,12 @@
 import Foundation
 import UIKit
 
+struct AdvertisingConsent: Codable, Equatable, Sendable {
+    let gdprApplies: Bool
+    let dataUsage: Bool
+    let personalization: Bool
+}
+
 struct AttributionContext: Encodable, Equatable, Sendable {
     let bundle: String
     let appsflyer_id: String
@@ -10,8 +16,12 @@ struct AttributionContext: Encodable, Equatable, Sendable {
     let os_version: String
     let version: String
 
+    let gdpr_applies: Bool
+    let ad_user_data: Bool?
+    let ad_personalization: Bool?
+
     init?(bundle: String?, appsFlyerID: String?, att: UInt, advertisingID: UUID?,
-                 idfv: UUID?, osVersion: String, version: String?) {
+                 idfv: UUID?, osVersion: String, version: String?, consent: AdvertisingConsent) {
         guard let bundle, !bundle.isEmpty,
               let appsFlyerID, !appsFlyerID.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
               att <= 3, !osVersion.isEmpty, let version, !version.isEmpty else { return nil }
@@ -23,6 +33,9 @@ struct AttributionContext: Encodable, Equatable, Sendable {
         self.idfv = idfv
         self.os_version = osVersion
         self.version = version
+        gdpr_applies = consent.gdprApplies
+        ad_user_data = consent.gdprApplies ? consent.dataUsage : nil
+        ad_personalization = consent.gdprApplies ? consent.personalization : nil
     }
 }
 

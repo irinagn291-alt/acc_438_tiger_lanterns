@@ -1,1 +1,5 @@
-Players use switches to light a target lantern pattern. To review, play a courtyard puzzle, operate the switches to match the target pattern, then try a daily challenge. The available app information does not specify permissions or integrations.
+From the festival map, choose Play courtyard 1 on a fresh installation. This first board uses the cross rule. Tap the centre lantern once to light the courtyard, check the move count against par, then choose Next courtyard.
+
+Return to the festival map and enter Lotus pond to try diagonal switching. Each board states the active rule and whether all lanterns or only the starred lanterns must be lit. In a campaign puzzle, Hint highlights a switch and Restart restores the original arrangement. The map records a best result for each completed courtyard.
+
+Open Daily challenge to try the separate daily board. Completing it at par without hints earns a daily seal. Festival honours displays the corresponding progress. Puzzle play and saved progress are on the device and the walkthrough requires no account.

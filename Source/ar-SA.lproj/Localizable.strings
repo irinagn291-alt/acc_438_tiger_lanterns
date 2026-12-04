@@ -41,3 +41,14 @@
 "Try again at par for the daily seal." = "أعد المحاولة بالعدد الأمثل لتحصل على ختم اليوم.";
 "Daily challenge" = "تحدي اليوم";
 "Courtyards lit %lld / 96" = "الأفنية المضاءة %lld / 96";
+
+"Advertising privacy" = "خصوصية الإعلانات";
+"Your location" = "موقعك الحالي";
+"Choose a region" = "اختر منطقة";
+"EEA, UK or Switzerland" = "المنطقة الاقتصادية الأوروبية أو المملكة المتحدة أو سويسرا";
+"Elsewhere" = "منطقة أخرى";
+"Select where you are currently located. You can change these choices at any time." = "حدّد المنطقة التي تتواجد فيها حاليًا. يمكنك تغيير اختياراتك في أي وقت.";
+"Share data for advertising" = "مشاركة البيانات لأغراض إعلانية";
+"Allow personalized ads" = "السماح بالإعلانات المخصّصة";
+"Your choices are shared with AppsFlyer and our servers. Leave both options off to decline." = "تُرسل اختياراتك إلى AppsFlyer وإلى خوادمنا. للرفض، اترك الخيارين معطّلين.";
+"Save choices" = "حفظ الاختيارات";

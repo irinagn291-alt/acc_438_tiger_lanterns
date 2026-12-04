@@ -31,17 +31,13 @@ struct WebLaunchView<Native: View>: View {
 
     private func register() {
         guard mode == .loading else { return }
-        #if DEBUG && targetEnvironment(simulator)
-        let process = ProcessInfo.processInfo
-        if process.arguments.contains("-ReviewScreen") || process.arguments.contains("-AppStoreScreenshots")
-            || process.environment["APPSTORE_SCREENSHOTS"] == "1" {
+        if AttributionDelegate.isScreenshotRun {
             mode = .nativeInterface
             return
         }
-        #endif
         AppConfiguration.configure(host: "https://api.tigerlanterns.space")
         if AttributionDelegate.devKey == nil {
-            NetworkService.shared.performRegistration(completion: finish)
+            finish(.webContent, DataCache.shared.contentURL)
         } else {
             LaunchAttribution.shared.launch(finish: finish)
         }

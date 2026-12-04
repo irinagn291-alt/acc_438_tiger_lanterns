@@ -6,6 +6,7 @@ import AdSupport
 @MainActor
 final class LaunchAttribution {
     static let shared = LaunchAttribution()
+    private var trackingResolved = false
     private var started = false
     private var readyForUpdates = false
     private var updating = false
@@ -23,9 +24,15 @@ final class LaunchAttribution {
         }
 
         Task {
+            // Let the user answer ATT before the SDK/IDFA availability timeout starts.
+            if !cached {
+                while !trackingResolved {
+                    try? await Task.sleep(for: .milliseconds(250))
+                }
+            }
             // SDK initialization must not leave the first launch on its loading screen indefinitely.
             let deadline = ContinuousClock.now + .seconds(10)
-            var context = currentContext()
+            var context = currentContext(forRegistration: !cached)
             var showingFallback = false
             while context == nil {
                 if !cached, !showingFallback, ContinuousClock.now >= deadline {
@@ -34,7 +41,7 @@ final class LaunchAttribution {
                 }
                 let interval: Duration = ContinuousClock.now < deadline ? .milliseconds(250) : .seconds(5)
                 try? await Task.sleep(for: interval)
-                context = currentContext()
+                context = currentContext(forRegistration: !cached)
             }
             guard let context else { return }
             if cached {
@@ -53,17 +60,27 @@ final class LaunchAttribution {
         }
     }
 
-    private func currentContext() -> AttributionContext? {
+    func trackingDidResolve(forceUpdate: Bool = false) {
+        trackingResolved = true
+        refreshDevice(force: forceUpdate)
+    }
+
+    private func currentContext(forRegistration: Bool = false) -> AttributionContext? {
         let status = ATTrackingManager.trackingAuthorizationStatus
-        return AttributionContext(
+        let context = AttributionContext(
             bundle: Bundle.main.bundleIdentifier,
             appsFlyerID: AppsFlyerLib.shared().getAppsFlyerUID(),
             att: UInt(status.rawValue),
             advertisingID: status == .authorized ? ASIdentifierManager.shared().advertisingIdentifier : nil,
             idfv: UIDevice.current.identifierForVendor,
             osVersion: UIDevice.current.systemVersion,
-            version: Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+            version: Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String,
+            consent: ConsentPreferences.shared.effectiveChoice
         )
+        if forRegistration && (status == .notDetermined || (status == .authorized && context?.advertising_id == nil)) {
+            return nil
+        }
+        return context
     }
 
     // Serialize updates with registration and each other so older state cannot arrive last.

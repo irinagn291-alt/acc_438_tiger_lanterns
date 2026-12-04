@@ -67,6 +67,10 @@ final class NetworkService {
             return
         }
 
+        guard !appsflyerId.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+            gate.finish(.nativeInterface, nil)
+            return
+        }
         let bundle = getBundleIdentifier()
         let requestBody = RegistrationRequest(
             bundle: bundle,
